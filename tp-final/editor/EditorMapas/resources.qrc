@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/mapas">
+        <file>imagenes/vice_city.png</file>
+        <file>imagenes/san_andreas.png</file>
+        <file>imagenes/liberty_city.png</file>
+    </qresource>
+    <qresource prefix="/images">
+        <file>imagenes/bandera.jpg</file>
+        <file>imagenes/new_circuit.jpg</file>
+        <file>imagenes/edit_circuit.png</file>
+        <file>imagenes/fondo.png</file>
+    </qresource>
+    <qresource prefix="/circuitos">
+        <file>imagenes/Game Boy _ GBC - Grand Theft Auto - Backgrounds - Vice City.png</file>
+        <file>imagenes/Game Boy _ GBC - Grand Theft Auto - Backgrounds - San Andreas.png</file>
+        <file>imagenes/Game Boy _ GBC - Grand Theft Auto - Backgrounds - Liberty City.png</file>
+    </qresource>
+    <qresource prefix="/mask">
+        <file>imagenes/003 - B_STREETS - Vice City.png</file>
+        <file>imagenes/002 - B_STREETS - San Andreas.png</file>
+        <file>imagenes/001 - B_STREETS - Liberty City.png</file>
+    </qresource>
+</RCC>

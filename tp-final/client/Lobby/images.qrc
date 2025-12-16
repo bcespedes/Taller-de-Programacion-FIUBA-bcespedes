@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/lobby">
+        <file>images/join.png</file>
+        <file>images/create.png</file>
+        <file>images/waiting2.jpg</file>
+        <file>images/background.jpg</file>
+    </qresource>
+    <qresource prefix="/cars">
+        <file>images/Sport.png</file>
+        <file>images/Convertible.png</file>
+        <file>images/Compact.png</file>
+        <file>images/Truck.png</file>
+        <file>images/Sedan.png</file>
+        <file>images/Rally.png</file>
+        <file>images/Jeep.png</file>
+    </qresource>
+</RCC>

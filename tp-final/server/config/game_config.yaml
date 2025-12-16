@@ -1,0 +1,26 @@
+game:
+
+  game_fps: 60
+  wait_seconds_upgrade_shop: 10
+  wait_seconds_countdown: 3
+  timeout_seconds_race: 600
+  wait_seconds_leaderboard: 5
+  wait_seconds_game_finished: 5
+  penalty_per_upgrade: 10
+
+  upgrades:
+    health_upgrade: 50.0
+    speed_upgrade: 3.0
+    acceleration_upgrade: 5.0
+    handling_upgrade: 30.0
+
+
+server:
+  server_port: 8080
+  max_concurrent_games: 3
+  min_races_per_game: 1
+  max_races_per_game: 8
+  min_players_per_game: 1
+  max_players_per_game: 8
+  command_queue_capacity: 300
+  snapshot_queue_capacity: 100

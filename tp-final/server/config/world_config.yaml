@@ -1,0 +1,56 @@
+world:
+
+  pixels_per_meter: 30
+
+  races_folder: "/var/nfs/races/"
+
+
+  liberty_city:
+    collidables:
+      on_ground: "/var/nfs/world/collidables/on_ground_collidables_liberty_city.json"
+      on_bridge: "/var/nfs/world/collidables/on_bridge_collidables_liberty_city.json"
+
+    sensors:
+      on_bridge: "/var/nfs/world/sensors/on_bridge_sensors_liberty_city.json"
+      under_bridge: "/var/nfs/world/sensors/under_bridge_sensors_liberty_city.json"
+
+    object_rendering:
+      bridge: "/var/nfs/world/object_rendering/bridges_liberty_city.json"
+      decoration: "/var/nfs/world/object_rendering/decorations_liberty_city.json"
+    
+    npc:
+      npc_file: "/var/nfs/world/npcs/npcs_liberty_city.json"
+
+
+  san_andreas:
+    collidables:
+      on_ground: "/var/nfs/world/collidables/on_ground_collidables_san_andreas.json"
+      on_bridge: "/var/nfs/world/collidables/on_bridge_collidables_san_andreas.json"
+
+    sensors:
+      on_bridge: "/var/nfs/world/sensors/on_bridge_sensors_san_andreas.json"
+      under_bridge: "/var/nfs/world/sensors/under_bridge_sensors_san_andreas.json"
+
+    object_rendering:
+      bridge: "/var/nfs/world/object_rendering/bridges_san_andreas.json"
+      decoration: "/var/nfs/world/object_rendering/decorations_san_andreas.json"
+    
+    npc:
+      npc_file: "/var/nfs/world/npcs/npcs_san_andreas.json"
+
+
+  vice_city:
+    collidables:
+      on_ground: "/var/nfs/world/collidables/on_ground_collidables_vice_city.json"
+      on_bridge: "/var/nfs/world/collidables/on_bridge_collidables_vice_city.json"
+
+    sensors:
+      on_bridge: "/var/nfs/world/sensors/on_bridge_sensors_vice_city.json"
+      under_bridge: "/var/nfs/world/sensors/under_bridge_sensors_vice_city.json"
+
+    object_rendering:
+      bridge: "/var/nfs/world/object_rendering/bridges_vice_city.json"
+      decoration: "/var/nfs/world/object_rendering/decorations_vice_city.json"
+    
+    npc:
+      npc_file: "/var/nfs/world/npcs/npcs_vice_city.json"

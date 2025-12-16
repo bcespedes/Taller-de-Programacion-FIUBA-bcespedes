@@ -1,0 +1,137 @@
+physics:
+  collidable:
+    density: 1.0
+    friction: 0.0
+    restitution: 0.0
+  
+  race_start:
+    meters_x: 2.828
+    meters_y: 3.171
+  
+  cars:
+
+    compact:
+      model: "Compact"
+      width: 0.366667
+      height: 0.466667 
+      density: 1.0
+      friction: 0.45
+      restitution: 0.1
+      linear_damping: 0.8
+      angular_damping: 1.8
+      min_turn_speed: 0.08
+      acceleration: 4.0
+      braking_factor: 0.4
+      max_speed: 17.0
+      drift_factor: 0.85
+      turn_torque: 0.040
+      mass: 1.0
+      health: 30
+  
+    sport:
+      model: "Sport"
+      width: 0.400000
+      height: 0.666667
+      density: 1.0
+      friction: 0.5
+      restitution: 0.05
+      linear_damping: 0.6
+      angular_damping: 1.2
+      min_turn_speed: 0.15
+      acceleration: 5.0
+      braking_factor: 0.6
+      max_speed: 28.0
+      drift_factor: 0.6
+      turn_torque: 0.045
+      mass: 1.0
+      health: 70
+
+    convertible:
+      model: "Convertible"
+      width: 0.366667
+      height: 0.666667
+      density: 1.0
+      friction: 0.42
+      restitution: 0.08
+      linear_damping: 0.9
+      angular_damping: 2.0
+      min_turn_speed: 0.1
+      acceleration: 5.5
+      braking_factor: 0.35
+      max_speed: 25.0
+      drift_factor: 0.8
+      turn_torque: 0.042
+      mass: 1.0
+      health: 85
+
+    sedan:
+      model: "Sedan"
+      width: 0.400000
+      height: 0.666667
+      density: 1.0
+      friction: 0.4
+      restitution: 0.05           
+      linear_damping: 1.0
+      angular_damping: 2.2
+      min_turn_speed: 0.12        
+      acceleration: 5.0
+      braking_factor: 0.4
+      max_speed: 18.0
+      drift_factor: 0.7
+      turn_torque: 0.038
+      mass: 1.0
+      health: 150
+
+    jeep:
+      model: "Jeep"
+      width: 0.433333
+      height: 0.650000
+      density: 1.0
+      friction: 0.55
+      restitution: 0.15
+      linear_damping: 1.3
+      angular_damping: 3.0
+      min_turn_speed: 0.15
+      acceleration: 3.5
+      braking_factor: 0.35
+      max_speed: 20.0
+      drift_factor: 0.5
+      turn_torque: 0.035
+      mass: 1.0
+      health: 220
+
+    rally:
+      model: "Rally"
+      width: 0.366667
+      height: 0.666667
+      density: 1.0
+      friction: 0.35
+      restitution: 0.1            
+      linear_damping: 0.7
+      angular_damping: 1.5
+      min_turn_speed: 0.05
+      acceleration: 4.5
+      braking_factor: 0.5
+      max_speed: 15.0
+      drift_factor: 0.6
+      turn_torque: 0.050
+      mass: 1.0
+      health: 250
+
+    truck:
+      model: "Truck"
+      width: 0.333333
+      height: 0.800000
+      density: 1.0
+      friction: 0.35
+      restitution: 0.02
+      linear_damping: 1.5
+      angular_damping: 3.5
+      min_turn_speed: 0.25
+      acceleration: 3.0
+      braking_factor: 0.25
+      max_speed: 12.0
+      drift_factor: 0.3
+      turn_torque: 0.030
+      mass: 1.0
+      health: 300
